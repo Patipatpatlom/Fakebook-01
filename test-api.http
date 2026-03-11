@@ -1,0 +1,16 @@
+@BASE_URL=http://localhost:8899
+
+### Login
+POST {{BASE_URL}}/api/auth/login
+Content-Type: application/json
+
+{
+    "identity" : "andy@gmail.com",
+    "password" : "123456"
+}
+
+###
+
+### POST 
+POST {{BASE_URL}}/api/post
+

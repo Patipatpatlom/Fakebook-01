@@ -16,7 +16,7 @@ datasource db {
 model User {
   id           Int            @id @default(autoincrement())
   firstName    String
-  lastname     String
+  lastName     String
   email        String?        @unique
   mobile       String?        @unique
   password     String

@@ -1,5 +1,16 @@
 @BASE_URL=http://localhost:8899
 
+# Login api
+POST {{BASE_URL}}/api/auth/login HTTP/1.1
+content-type: application/json
+
+{
+ "identity" : "andy@ggg.mail",
+ "password" : "123456"
+}
+###
+
+
 ### login
 POST {{BASE_URL}}/api/auth/login
 Content-Type: application/json
@@ -24,13 +35,12 @@ GET {{BASE_URL}}/api/products
 GET {{BASE_URL}}/api/auth/me
 
 ### Register api
-POST {{BASE_URL}}/api/auth/register
+POST {{BASE_URL}}/api/auth/register HTTP/1.1
 content-type: application/json
 
 {
-# "identity" : "someone@ggg.mail",
-"identity" : "1234567890",
- # "identity" : "someone@ggg.mail",
+# "identity" : "333333333",
+ "identity" : "sometwo@ggg.mail",
  "firstName" : "someone",
  "lastName" : "codecamp",
  "password" : "123456",

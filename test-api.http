@@ -16,7 +16,7 @@ POST {{BASE_URL}}/api/auth/login
 Content-Type: application/json
 
 {
-    "identity" : "andy@gmail.com",
+    "identity" : "andy@ggg.mail",
     "password" : "123456"
 }
 
@@ -30,9 +30,15 @@ POST {{BASE_URL}}/api/post
 #test not-found
 GET {{BASE_URL}}/api/products
 
-### 
- 
+### Get Me
 GET {{BASE_URL}}/api/auth/me
+
+### Get Me use Token
+GET {{BASE_URL}}/api/auth/me HTTP/1.1
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzczMzcxNTUzLCJleHAiOjE3NzQ2Njc1NTN9.ejRMnLnb8BehQc_5VvImBkiVQ4OBS3u2M9L9tpW5Pu8
+
+###
+
 
 ### Register api
 POST {{BASE_URL}}/api/auth/register HTTP/1.1

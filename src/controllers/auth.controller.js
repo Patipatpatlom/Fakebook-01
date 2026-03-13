@@ -65,6 +65,6 @@ export async function login(req, res, next) {
   })
 }
 export async function getMe(req, res, next) {
-  console.log(x)
+  // console.log(x)
   res.send('GetMe Controller')
 }

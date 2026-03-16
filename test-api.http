@@ -20,7 +20,6 @@ Content-Type: application/json
     "password" : "123456"
 }
 
-###
 
 ### POST 
 POST {{BASE_URL}}/api/post
@@ -35,7 +34,7 @@ GET {{BASE_URL}}/api/auth/me
 
 ### Get Me use Token
 GET {{BASE_URL}}/api/auth/me HTTP/1.1
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzczMzcxNTUzLCJleHAiOjE3NzQ2Njc1NTN9.ejRMnLnb8BehQc_5VvImBkiVQ4OBS3u2M9L9tpW5Pu8
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzczNjMwMzUwLCJleHAiOjE3NzQ5MjYzNTB9.vjFg0pswudr9J28L_9veYfv-8mpyDIOfKu5uBzJGww8
 
 ###
 

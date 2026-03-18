@@ -11,7 +11,7 @@ export default async function authenticate(req, res, next) {
 
   // ดึง token ออกมา
   const [, token] = authorization.split(" ");
-  console.log(token);
+  // console.log(token);
 
   //if not have token
   if (!token) {
@@ -20,13 +20,16 @@ export default async function authenticate(req, res, next) {
 
   //verify token
   const payload = jwt.verify(token, process.env.JWT_SECRET);
-  console.log(payload);
+  // console.log(payload);
 
   //เอา payload.id ไปหา user
   const foundUser = await prisma.user.findUnique({
     where: { id: payload.id },
   });
-  console.log(foundUser);
+  if(!foundUser){
+    return next(createHttpError[401]('Unauthorized 3'))
+  }
+  // console.log(foundUser);
   
   //rip passwird, createdAt, updatedAt 
   const {password, createdAt, updatedAt, ...userInfo} = foundUser

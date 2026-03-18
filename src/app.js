@@ -3,6 +3,8 @@ import authRoute from "./routes/auth.route.js"
 import notFoundMiddleware from "./middleware/notFound.middleware.js"
 import errorMiddleware from "./middleware/error.middleware.js"
 import cors from "cors"
+import postRoute from "./routes/post.route.js"
+import authenticate from "./middleware/authenticate.middleware.js"
 
 const app = express()
 app.use(cors({
@@ -14,7 +16,7 @@ app.use(cors({
 app.use(express.json())
 
 app.use("/api/auth", authRoute)
-app.use('/api/post', (req, res)=>{ res.send('post service')})
+app.use('/api/post', authenticate , postRoute)
 app.use('/api/comment',(req, res)=>{ res.send('comment service')})
 app.use('/api/like',(req, res)=>{ res.send('like service')})
 // not found

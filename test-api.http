@@ -51,4 +51,8 @@ content-type: application/json
  "password" : "123456",
  "confirmPassword" : "123456"
 }
+### Delete Post
+DELETE {{BASE_URL}}/api/post/7
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzczODIwMDM3LCJleHAiOjE3NzUxMTYwMzd9.tM3dr2upzqCN4j6QSuGtaD4_2634UJc9JGrpDWlxQHk
+
 
